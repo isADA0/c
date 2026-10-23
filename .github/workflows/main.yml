@@ -2,7 +2,7 @@ name: sc3 check-in
 
 on:
   schedule:
-    - cron: "5 0 * * *"
+    - cron: "5 1 * * *"
   workflow_dispatch:
 
 permissions:
