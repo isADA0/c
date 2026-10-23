@@ -32,7 +32,7 @@ Get the cookie: log in, open DevTools → Network → refresh → copy the `Cook
 fwxs="your-cookie" node fwxs_checkin.js
 ```
 
-**GitHub Actions** — add a repository secret named `FWXS`. The bundled workflow runs daily at 00:05 UTC (08:05 Beijing) and can be triggered manually. Never commit the cookie to the repository.
+**GitHub Actions** — add a repository secret named `FWXS`. The bundled workflow runs daily at 01:05 UTC (09:05 Beijing) and can be triggered manually. Never commit the cookie to the repository.
 
 ## License
 
